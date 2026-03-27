@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f6fc;
+}
+
+.result-container{
+    width:500px;
+    margin:120px auto;
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.result-title{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.result-text{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.diabetic{
+    color:red;
+}
+
+.not-diabetic{
+    color:green;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:10px 20px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.back-btn:hover{
+    background:#0056b3;
+}

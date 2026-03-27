@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Prediction</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style2.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Diabetes Prediction System</h1>
+
+<div class="about">
+<a href="{% url 'about' %}" class="home-btn">About</a>
+</div>
+<div class="about">
+<a href="{% url 'predict' %}" class="home-btn">Prediction</a>
+</div>
+
+
+
+</div>
+
+</body>
+</html>

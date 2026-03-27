@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+<title>Diabetes Prediction Result</title>
+<link rel="stylesheet" href="{% static 'css/style1.css' %}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+<h1>Diabetes Prediction Result</h1>
+
+{% if result == 1 %}
+
+<p class="diabetic">
+🔴 Person is Diabetic
+</p>
+
+<p>
+Diabetes Risk: <strong>{{ risk }}%</strong>
+</p>
+
+{% else %}
+
+<p class="not-diabetic">
+🟢 Person is Not Diabetic
+</p>
+
+<p>
+Diabetes Risk: <strong>{{ risk }}%</strong>
+</p>
+
+{% endif %}
+
+<a href="/" class="back-btn">Go Back</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Prediction</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style2.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Diabetes Prediction System</h1>
+
+<div class="Home">
+<a href="{% url 'home' %}" class="home-btn">Home</a>
+</div>
+
+
+<form action="/predict/" method="post">
+    {% csrf_token %}
+
+
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>BMI</label>
+<input type="number" name="bmi" step="any" required>
+
+<label>Physical Activity Hours per Week</label>
+<input type="number" name="activity" step="any" required>
+
+<label>Diet Type</label>
+<input type="number" name="diet" required>
+
+<label>Smoking</label>
+<input type="number" name="smoking" required>
+
+<label>Alcohol</label>
+<input type="number" name="alcohol" required>
+
+<label>Stress Level</label>
+<input type="number" name="stress" required>
+
+<label>Family History of Diabetes</label>
+<input type="number" name="family" required>
+
+<label>Sleep Hours per Night</label>
+<input type="number" name="sleep" step="any" required>
+
+<button type="submit" class="home-btn">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
